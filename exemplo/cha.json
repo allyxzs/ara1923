@@ -1,0 +1,40 @@
+{
+  "teas": [
+    {
+      "name": "Sencha",
+      "type": "green",
+      "leaf_g": 4,
+      "water_ml": 200,
+      "temp_c": 75,
+      "steep_s": 60,
+      "infusions": 3
+    },
+    {
+      "name": "Silver Needle",
+      "type": "white",
+      "leaf_g": 3,
+      "water_ml": 200,
+      "temp_c": 80,
+      "steep_s": 120,
+      "infusions": 3
+    },
+    {
+      "name": "Assam",
+      "type": "black",
+      "leaf_g": 3,
+      "water_ml": 250,
+      "temp_c": 98,
+      "steep_s": 210,
+      "infusions": 2
+    },
+    {
+      "name": "Tie Guan Yin",
+      "type": "oolong",
+      "leaf_g": 5,
+      "water_ml": 150,
+      "temp_c": 92,
+      "steep_s": 45,
+      "infusions": 4
+    }
+  ]
+}
